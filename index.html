@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learning html sytantics</title>
+    <style>
+        table,th,td{
+            border:1px solid black
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+            margin: 10px;
+    
+        }
+        header,nav,section,aside,footer{
+            border: 1px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+            
+        }
+        nav a{
+            margin-right: 10px;
+            color:blue;
+        }
+        nav a:hover{
+            text-decoration: underline;
+        }
+        .btn{
+            background-color: lawngreen;
+            border: 1px solid green;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!--heading-->
+    <header>
+        <h1>my semantic tuturial website</h1>
+        <p>earning my semantics and basic elements</p>
+
+    </header>
+    <!--navigation-->
+    <nav>
+        <a href="about">about</a>
+        <a href="skills">skills</a>
+        <a href="hobbies">hobbies</a>
+        <a href="contacts">contacts</a>
+
+    </nav>
+    <!--main content-->
+    <main style="display:flex ;gap: 10px">
+        <!--main section-->
+        <section style="flex:3">
+            <!--about-->
+             <h2 id="about">about me</h2>
+        <p>i play roblox and many other games and i relly mean it alot of games that u dont even know</p>
+        <!--skils table-->
+        <h2 id="skills">my skills</h2>
+        <table>
+            <tr>
+                <th>about</th>
+                <th>skills</th>
+                <th>hobbies</th>
+                <th>contacts</th>
+            </tr>
+            <tr>
+                <td>brayden</td>
+                <td>gaming</td>
+                <td>swiming</td>
+                <td>fun</td>
+            </tr>
+            <tr>
+                <td>brayden</td>
+                <td>roblox</td>
+                <td>robux</td>
+                <td>game</td>
+            </tr>   
+        </table>
+        <!--hobbies-->
+        <h2 id="hobbies">hobbies</h2>
+        <ul>
+            <li>roblox</li>
+            <li>pro</li>
+            <li>master</li>
+        </ul>
+        <!--buttons-->
+        <h2>buttons</h2>
+        <button class="btn" onclick="alert('free robux if u click button')">robux</button>
+        <button class="btn" onclick="alert('no robux for u got scammed')">google</button>
+
+        </section>
+        <!--side bar-->
+        <aside style="flex: 1">
+            <h2>quick links</h2>
+            <a href="top">top</a>
+             <a href="side mail">side mail</a>
+             <a href="mailto:brayden@gmail.com">mailto:brayden@gmail.com</a>
+             <a href="https://www.roblox.com/home" target="_blank">https://www.roblox.com/home</a>
+        </aside>
+    </main>
+    <!--contact form-->
+    <h2>contact form</h2>
+    <form>
+        <label>Name:</label><br>
+        <input type="name"></br>
+        <label>Email</label><br>
+        <input type="email"></br>
+        <label>Message</label><br>
+        <textarea name="message" rows="4"></textarea><br>
+        <button>submit</button><br>
+        
+    </form>
+    <section>
+
+    </section>
+    <!--footer-->
+    <footer>
+        <p>copyright 26</p>
+       
+    </footer>
+</body>
+</html>
